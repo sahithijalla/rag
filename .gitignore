@@ -1,0 +1,10 @@
+# Ignore API keys
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# FAISS vectorstore
+vectorstore/
+docs/
